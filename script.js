@@ -1,4 +1,3 @@
-// ✅ mantener sesión
 if (localStorage.getItem("sesionActiva") === "true") {
     window.location.href = "panel.html";
 }
@@ -20,7 +19,6 @@ async function entrar() {
         return;
     }
 
-    // 🔥 guardar sesión SOLO en ese navegador
     localStorage.setItem("sesionActiva", "true");
 
     window.location.href = "panel.html";
